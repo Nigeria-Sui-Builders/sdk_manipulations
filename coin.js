@@ -10,7 +10,7 @@ const suihubClientNSClient = new SuinsClient({
 })
 
 
-const address = await suihubClientNSClient.getNameRecord("dotsie.sui")
+const address = await suihubClientNSClient.getNameRecord("beta.sui")
 
 // console.log("connveerted address", address)
 
