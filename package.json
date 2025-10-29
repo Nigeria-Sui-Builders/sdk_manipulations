@@ -1,5 +1,6 @@
 {
 	"dependencies": {
+		"@mysten/dapp-kit": "^0.19.7",
 		"@mysten/sui": "^1.43.2",
 		"@mysten/suins": "^0.9.8",
 		"ts-node": "^10.9.2"
